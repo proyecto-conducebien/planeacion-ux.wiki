@@ -1,16 +1,4 @@
-
 - **ID** - String
-
-- **role** - Rol - Rol -> ID
-
-- **rating** - Calificación - Number
-
-
-- **gender** - Number
-- **birth_date** - DateTime
-- **citizenship** - String
-
-
 - **title** - Título - String
 - **category** - Categoría - ID
 - **branch** - Sucursal - ID
@@ -21,3 +9,4 @@
 - **stock_quantity** - Cantidad disponible - Number
 - **description** - Descripción - String 
 - **terms** - Condiciones - String
+
